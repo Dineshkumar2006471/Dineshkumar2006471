@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "info-card.svg")
 STATIC = bool(os.environ.get("STATIC"))
 
-W, H = 480, 376
+W, H = 480, 396
 PAD = 20
 TITLEBAR_H = 30
 KEY_X = PAD
@@ -32,26 +32,28 @@ GREEN = "#3fb950"
 ACCENT = "#22d3ee"
 
 # content model: tuples describing each row
-# ("host",)                    -> "avi@github" + rule
+# ("host",)                    -> "dinesh@github" + rule
 # ("kv", key, value)           -> orange key + light value
 # ("sec", title)               -> blue "— title —" rule
 # ("bul", text)                -> green dot + light text
 # ("gap",)                     -> vertical space
 ROWS = [
     ("host",),
-    ("kv", "Now", "Intern @ Infosys Springboard"),
-    ("kv", "Prev", "SDE Intern @ Bluestock Fintech"),
+    ("kv", "Now", "1M1B AI & Sust. Virtual Intern"),
+    ("kv", "Role", "Google Student Ambassador '26"),
+    ("kv", "Prev", "Infosys '26 · Bluestock · Unified"),
     ("kv", "Edu", "CS AI/ML @ Sanskriti Univ ('28)"),
-    ("kv", "OpenSrc", "Contributor @ GSSoC '26 & SSoC '26"),
+    ("kv", "OpenSrc", "GSSoC done · OSCI · SWOC S7 sel."),
     ("gap",),
     ("sec", "Stack"),
-    ("kv", "Frontend", "Next.js, React.js, TypeScript"),
-    ("kv", "Backend", "Node.js, Python, FastAPI, SQL"),
-    ("kv", "AI/Cloud", "Agentic AI, LLMs, Google Cloud"),
+    ("kv", "Langs", "TypeScript, Python, JS, C++, SQL"),
+    ("kv", "Web/API", "React, Next.js, Node, FastAPI"),
+    ("kv", "AI/Cloud", "Multi-Agent, Gemini, GCP, AWS"),
     ("gap",),
     ("sec", "Highlights"),
-    ("bul", "Built IntelliPlant (RAG-Powered AI)"),
-    ("bul", "Architecting Scalable AI-Agent Systems"),
+    ("bul", "1st @ AI Agent Builder '26 (team)"),
+    ("bul", "WorldQuant Gold · PromptWars #278"),
+    ("bul", "3 merged ext. PRs · Goal: GSoC '27"),
 ]
 
 
